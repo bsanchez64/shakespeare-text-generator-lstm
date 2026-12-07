@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+
+# data and model weights
+*.txt
+!requirements.txt
+*.sql
+*.zip
+*.pt
+*.pth
+data/
+oss_data/
